@@ -7,7 +7,7 @@ import { basename, dirname, isAbsolute, join, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 
-export const VERSION = '0.6.4-hardened.1-dev';
+export const VERSION = '0.6.4-hardened.1';
 export const UPSTREAM_SHA256 = '2a290200ac883f941d3c1de7e2acfc9f382ce20fa7504f0af9ac6bbb0ea32fa1';
 const MAX_DRAFT = 128 * 1024;
 const MAX_ASSET = 5 * 1024 * 1024;

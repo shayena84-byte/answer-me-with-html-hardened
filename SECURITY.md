@@ -1,18 +1,5 @@
-# Security Policy
+# Security policy / Политика безопасности
 
-## Supported versions
+Scope: the dedicated skill `skills/answer-me-with-html-hardened` and its local-only CLI. Read [SECURITY-HARDENED.md](SECURITY-HARDENED.md) for the threat model, accepted risks and verification requirements. Only the most recent hardened release is maintained. The original CLI is retained for upstream development, not as a hardened interface.
 
-Only the latest release of answer-me-with-html gets security fixes. Update to the newest version before you report a problem.
-
-| Version | Supported |
-| --- | --- |
-| Latest release (0.5.x) | Yes |
-| Older releases | No |
-
-## Report a vulnerability
-
-Do not open a public issue for a security problem.
-
-Report it privately through GitHub: go to the repository's **Security** tab and choose **Report a vulnerability**, or open <https://github.com/QingYunA/answer-me-with-html/security/advisories/new>.
-
-Include the version, the steps to reproduce the problem, and what an attacker can do with it.
+Please use the repository's [Security page](https://github.com/shayena84-byte/answer-me-with-html-hardened/security) to report security defects privately if private reporting is available. Do not post exploit details, logs, credentials or sensitive data in public issues. Upstream defects should follow the [upstream policy](https://github.com/QingYunA/answer-me-with-html/blob/main/SECURITY.md).
